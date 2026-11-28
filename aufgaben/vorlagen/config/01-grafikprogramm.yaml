@@ -1,0 +1,25 @@
+schema: spec-driven
+
+context: |
+  Product
+  - A paint tool for desktop browsers, used with a mouse; static files only, no backend.
+
+  Tech stack
+  - Plain JavaScript and CSS files that the browser loads directly: no build step, no runtime libraries.
+  - Unit tests use Node's built-in test runner (node --test).
+  - Browser tests use Playwright, the only dev dependency.
+  - Every spec scenario is checked by an automated test; no manual checks.
+
+  Test environment
+  - All tests run headless and only locally; there is no CI.
+  - Browser tests use Playwright's own Chromium headless shell; no installed browser is needed.
+  - The test setup starts its own local web server; tests need no running server and no network access.
+
+  UI
+  - Modern look: the canvas fills the window, and the tools sit in a floating toolbar.
+  - Dark theme.
+
+  Course additions (S6862, not part of the reference project)
+  - Write all artifacts in German. Keep OpenSpec structural headings (## Why, ## What Changes, ### Requirement:, #### Scenario:) and SHALL, MUST, GIVEN, WHEN, THEN in English.
+  - Playwright 1.65.1 and its Chromium headless shell are preinstalled. Pin @playwright/test to exactly 1.65.1, without ^ or ~.
+  - Each test is named after its spec scenario.

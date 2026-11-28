@@ -1,10 +1,8 @@
 FROM mcr.microsoft.com/devcontainers/base:ubuntu-24.04
 
-# System-Werkzeuge, Java-Laufzeit für OpenFastTrace, Python mit pytest für die Übung produktsuche.
-# pip3 und venv für eigene Pakete: Ubuntu lässt pip3 install nur in einer virtuellen Umgebung zu (python3 -m venv .venv)
+# System-Werkzeuge
 RUN apt-get update && \
-    apt-get install -y --no-install-recommends curl ca-certificates jq git \
-        openjdk-21-jre-headless python3 python3-pytest python3-pip python3-venv && \
+    apt-get install -y --no-install-recommends curl ca-certificates jq git && \
     rm -rf /var/lib/apt/lists/*
 
 # Node.js 22: OpenSpec 2.0.0 braucht 22.12 oder neuer, die Übungen nutzen node --test
@@ -24,15 +22,14 @@ ENV OPENSPEC_TELEMETRY=0 \
 ARG CLAUDE_CODE_VERSION=2.1.322
 RUN npm install -g @anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}
 
-# OpenFastTrace als JAR von Maven Central, mit Prüfsumme. Aufruf: java -jar "$OFT_JAR" trace ...
-ARG OFT_VERSION=4.11.0
-ARG OFT_SHA256=f094cd314f0fc4236f513f66fb39260a16f72e2320beb6b4fdeb7940b9b8cf87
-RUN mkdir -p /opt/openfasttrace && \
-    curl -fsSL -o /opt/openfasttrace/openfasttrace-${OFT_VERSION}.jar \
-      https://repo1.maven.org/maven2/org/itsallcode/openfasttrace/openfasttrace/${OFT_VERSION}/openfasttrace-${OFT_VERSION}.jar && \
-    echo "${OFT_SHA256}  /opt/openfasttrace/openfasttrace-${OFT_VERSION}.jar" | sha256sum -c -
-ENV OFT_JAR=/opt/openfasttrace/openfasttrace-4.11.0.jar
-
 # Ordner für Anmeldung und Einstellungen von Claude Code. Die devcontainer.json legt ein Volume darauf,
 # damit die Anmeldung einen Neubau des Containers übersteht. Der Ordner gehört vscode, das Volume erbt das.
 RUN mkdir -p /home/vscode/.claude && chown vscode:vscode /home/vscode/.claude
+
+# Playwright mit Chromium-Headless-Shell für die Browser-Tests des Grafikprogramms (Entscheidung des Autors 2026-11-28).
+# Die Version muss zur Vorlage config/01-grafikprogramm.yaml passen. Der Ordner gehört vscode, damit eine
+# andere Version bei Netz nachgeladen werden kann.
+ARG PLAYWRIGHT_VERSION=1.65.1
+ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+RUN npx -y playwright@${PLAYWRIGHT_VERSION} install --with-deps --only-shell chromium && \
+    chown -R vscode:vscode /ms-playwright

@@ -1,6 +1,13 @@
-# S6862 – Lernumgebung
+# Lernumgebung S6862
 
-Lernumgebung für den Kurs **Spec-Driven Development mit OpenSpec**. Sie bringt alle Werkzeuge mit. Die Projekte der Übungen legt ihr selbst an.
+Lernumgebung für den Kurs **Spec-Driven Development mit OpenSpec**. Sie bringt alle Werkzeuge mit. Das Grafikprogramm der Übungen entsteht in diesem Projektordner.
+
+## Aufbau
+
+- `aufgaben/`: die neun Übungen als PDF, `01-…` bis `09-…`
+- `aufgaben/vorlagen/`: Vorlagen zum Kopieren in das Projekt, Übersicht in `aufgaben/vorlagen/README.md`
+- Projektordner (dieser Ordner): hier legt Übung 1 OpenSpec an, jede weitere Übung baut das Grafikprogramm weiter.
+- `.claude/settings.json`: erlaubt Claude Code npm install, npm test, npm run, npx playwright, node und openspec und nimmt Dateiänderungen im Projektordner ohne Rückfrage an (acceptEdits), damit ein langes apply durchläuft. In der Claude-Code-Erweiterung von VS Code gilt der Modus nicht, dort vor dem apply im Modusmenü auf automatisches Annehmen umschalten
 
 ## Start mit DevContainer
 
@@ -38,8 +45,8 @@ Im Container stehen bereit:
 | OpenSpec | 2.0.0 | `openspec --version` |
 | Claude Code | 2.1.322 | `claude --version` |
 | Node.js | 22 | `node --version` |
-| OpenFastTrace | 4.11.0, mit Java 21 | `java -jar "$OFT_JAR" help` |
+| Playwright mit Chromium-Headless-Shell | 1.65.1 | `ls /ms-playwright` |
 
-OpenFastTrace steht unter GPL-3.0-only. Der Container lädt es beim Bau von Maven Central. Wer das gebaute Image weitergibt, prüft die Pflichten der GPL-3.0. Eigene Texte stehen unter MIT (LICENSE). OpenSpec, Claude Code und OpenFastTrace sind Namen oder Marken ihrer Inhaber.
+Eigene Texte stehen unter MIT (LICENSE). OpenSpec, Claude Code und Playwright sind Namen oder Marken ihrer Inhaber.
 
 

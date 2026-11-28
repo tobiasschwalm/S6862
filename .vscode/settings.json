@@ -1,12 +1,7 @@
 {
   "editor.tabSize": 2,
 
-  "python.testing.pytestEnabled": true,
-  "python.testing.unittestEnabled": false,
-
   "files.exclude": {
-    "**/.DS_Store": true,
-    "**/__pycache__": true,
-    "**/.pytest_cache": true
+    "**/.DS_Store": true
   }
 }

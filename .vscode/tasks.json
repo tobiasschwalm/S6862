@@ -18,9 +18,9 @@
     },
     {
       "label": "Tests ausführen",
-      "detail": "Tests des Projekts der geöffneten Datei ausführen (node --test oder pytest)",
+      "detail": "Tests des Projekts der geöffneten Datei ausführen (node --test)",
       "type": "shell",
-      "command": "d='${fileDirname}'; while [ \"$d\" != / ] && [ ! -d \"$d/openspec\" ]; do d=$(dirname \"$d\"); done; cd \"$d\" && if ls test/*.test.js >/dev/null 2>&1; then node --test; else python3 -m pytest -q; fi",
+      "command": "d='${fileDirname}'; while [ \"$d\" != / ] && [ ! -d \"$d/openspec\" ]; do d=$(dirname \"$d\"); done; cd \"$d\" && node --test",
       "group": {
         "kind": "test",
         "isDefault": true

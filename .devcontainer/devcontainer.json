@@ -1,5 +1,5 @@
 {
-  "name": "S6862 – Spec-Driven Development mit OpenSpec",
+  "name": "S6862, Spec-Driven Development mit OpenSpec",
   "build": {
     "dockerfile": "Dockerfile"
   },
@@ -24,11 +24,9 @@
       "extensions": [
         "anthropic.claude-code",
         "redhat.vscode-yaml",
-        "ms-python.python",
-        "ms-vscode.live-server",
-        "mathematic.vscode-pdf"
+                "mathematic.vscode-pdf"
       ]
     }
   },
-  "postCreateCommand": "mkdir -p projekte && echo \"OpenSpec $(openspec --version), Node.js $(node --version), Claude Code $(claude --version), $(java -version 2>&1 | head -1), OpenFastTrace $(basename $OFT_JAR)\" && echo 'Lernumgebung bereit. Aufgaben in aufgaben/, Vorlagen in vorlagen/, eigene Projektordner unter projekte/.'"
+  "postCreateCommand": "echo \"OpenSpec $(openspec --version), Node.js $(node --version), Claude Code $(claude --version)\" && echo 'Lernumgebung bereit. Das Grafikprogramm entsteht in diesem Projektordner, Aufgaben in aufgaben/, Vorlagen in aufgaben/vorlagen/.'"
 }
