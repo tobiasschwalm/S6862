@@ -7,7 +7,7 @@ Lernumgebung für den Kurs **Spec-Driven Development mit OpenSpec**. Sie bringt 
 - `aufgaben/`: die neun Übungen als PDF, `01-…` bis `09-…`
 - `aufgaben/vorlagen/`: Vorlagen zum Kopieren in das Projekt, Übersicht in `aufgaben/vorlagen/README.md`
 - Projektordner (dieser Ordner): hier legt Übung 1 OpenSpec an, jede weitere Übung baut das Grafikprogramm weiter.
-- `.claude/settings.json`: erlaubt Claude Code npm install, npm test, npm run, npx playwright, node und openspec und nimmt Dateiänderungen im Projektordner ohne Rückfrage an (acceptEdits), damit ein langes apply durchläuft. In der Claude-Code-Erweiterung von VS Code gilt der Modus nicht, dort vor dem apply im Modusmenü auf automatisches Annehmen umschalten
+- `.claude/settings.json`: erlaubt Claude Code npm install, npm test, npm run, npx playwright, node und openspec und nimmt Dateiänderungen im Projektordner ohne Rückfrage an (acceptEdits), damit ein langes apply durchläuft. In der Claude-Code-Erweiterung von VS Code gilt der Modus nicht, dort vor dem apply im Modusmenü auf automatisches Annehmen umschalten.
 
 ## Start mit DevContainer
 
