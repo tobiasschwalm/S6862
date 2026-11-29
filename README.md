@@ -13,6 +13,8 @@ Lernumgebung für den Kurs **Spec-Driven Development mit OpenSpec**. Sie bringt 
 
 Voraussetzungen: [Docker Desktop](https://www.docker.com/products/docker-desktop) und [VS Code](https://code.visualstudio.com/) mit der Erweiterung **Dev Containers** (`ms-vscode-remote.remote-containers`).
 
+Docker Desktop ist laut Docker kostenlos für private Nutzung, nicht kommerzielle Open-Source-Projekte, Lernende einer Bildungseinrichtung und Unternehmen mit weniger als 250 Beschäftigten und unter 10 Mio. US-Dollar Jahresumsatz. Andere Unternehmen und Behörden brauchen ein kostenpflichtiges Abonnement ([Lizenzbedingungen](https://docs.docker.com/subscription/desktop-license/), abgerufen 2026-11-28). Wer auf einem Firmenrechner arbeitet, klärt die Lizenz vorab mit der eigenen IT.
+
 1. Repository klonen und den Ordner in VS Code öffnen
 2. „Reopen in Container“ wählen, oder über die Befehlspalette: _Dev Containers: Reopen in Container_
 3. Warten, bis der Container gebaut ist (einmalig einige Minuten)
@@ -47,6 +49,6 @@ Im Container stehen bereit:
 | Node.js | 22 | `node --version` |
 | Playwright mit Chromium-Headless-Shell | 1.65.1 | `ls /ms-playwright` |
 
-Eigene Texte stehen unter MIT (LICENSE). OpenSpec, Claude Code und Playwright sind Namen oder Marken ihrer Inhaber.
+Eigene Texte stehen unter MIT (LICENSE). OpenSpec, Claude Code, Playwright, Docker, VS Code und die übrigen genannten Produkt- und Firmennamen sind Namen oder Marken ihrer Inhaber. Die Lernumgebung ist unabhängig von deren Herstellern.
 
 

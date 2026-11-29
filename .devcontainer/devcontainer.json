@@ -24,7 +24,8 @@
       "extensions": [
         "anthropic.claude-code",
         "redhat.vscode-yaml",
-                "mathematic.vscode-pdf"
+        "mathematic.vscode-pdf",
+        "ms-vscode.live-server"
       ]
     }
   },

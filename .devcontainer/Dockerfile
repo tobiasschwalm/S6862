@@ -26,7 +26,7 @@ RUN npm install -g @anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}
 # damit die Anmeldung einen Neubau des Containers übersteht. Der Ordner gehört vscode, das Volume erbt das.
 RUN mkdir -p /home/vscode/.claude && chown vscode:vscode /home/vscode/.claude
 
-# Playwright mit Chromium-Headless-Shell für die Browser-Tests des Grafikprogramms (Entscheidung des Autors 2026-11-28).
+# Playwright mit Chromium-Headless-Shell für die Browser-Tests des Grafikprogramms
 # Die Version muss zur Vorlage config/01-grafikprogramm.yaml passen. Der Ordner gehört vscode, damit eine
 # andere Version bei Netz nachgeladen werden kann.
 ARG PLAYWRIGHT_VERSION=1.65.1
