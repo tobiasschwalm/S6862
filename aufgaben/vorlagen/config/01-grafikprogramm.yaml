@@ -17,9 +17,6 @@ context: |
   - The test setup starts its own local web server; tests need no running server and no network access.
   - Playwright 1.65.1 and its Chromium headless shell are preinstalled. Pin @playwright/test to exactly 1.65.1, without ^ or ~.
 
-  Language
-  - Write all artifacts in German. Keep OpenSpec structural headings (## Why, ## What Changes, ### Requirement:, #### Scenario:) and SHALL, MUST, GIVEN, WHEN, THEN in English.
-
   UI
   - Modern look: the canvas fills the window, and the tools sit in a floating toolbar.
   - Dark theme.

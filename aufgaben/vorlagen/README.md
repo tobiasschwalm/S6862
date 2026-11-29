@@ -4,7 +4,7 @@ Dateien zum Kopieren in das Grafikprogramm im Projektordner der Lernumgebung. In
 
 | Datei | Zweck | Benutzt in |
 |---|---|---|
-| `config/01-grafikprogramm.yaml` | ersetzt den Inhalt von `openspec/config.yaml`: Kontext des Grafikprogramms aus dem Referenzprojekt (Produkt, Technik ohne Build-Schritt, Tests mit node --test und Playwright, Testumgebung, Oberfläche), dazu Sprache der Artefakte und Playwright-Version | Übung: OpenSpec einrichten, alle späteren Übungen |
+| `config/01-grafikprogramm.yaml` | ersetzt den Inhalt von `openspec/config.yaml`: Kontext des Grafikprogramms aus dem Referenzprojekt (Produkt, Technik ohne Build-Schritt, Tests mit node --test und Playwright, Testumgebung, Oberfläche), dazu die Playwright-Version | Übung: OpenSpec einrichten, alle späteren Übungen |
 | `config/07-grafikprogramm-module.yaml` | dasselbe und dazu den Abschnitt „Architecture“ (`src/main.js` verbindet nur, ein Modul je Werkzeug in `src/tools/`, Oberfläche in `src/ui/`), ersetzt den Inhalt von `openspec/config.yaml` | Übung: Umbau ohne Verhaltensänderung |
 
 Eine Vorlage kopieren, zum Beispiel:
